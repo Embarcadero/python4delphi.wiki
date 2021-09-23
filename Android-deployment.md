@@ -4,4 +4,7 @@ The [Android demo directory](Demos/FMX/Android/Demo00) provides a sample of how 
 Python 3.9 is also availabe as an Android cross-compiled version within this repo. Fell free to use it and create your our deployable Python3 version.
 
 ### Using cross-compiled Python3.9 ###
-The [Android demo directory](Demos/FMX/Android/Demo00) uses [PyDistFinder](Demos/FMX/Android/PyDistFionder) to locate and easely deploy Python3.9 with a Delphi Android application. The [Android CameraPreviewDemo directory](Demos/FMX/Android/CameraPreviewDemo) also provides an overview in how to deploy Python3.9 and use the interoperability between Delphi and Python.
+The [Android demo](Demos/FMX/Android/Demo00) uses [PyDistFinder](Demos/FMX/Android/PyDistFionder) to locate and easely deploy Python3.9 with a Delphi Android application. The [Android CameraPreviewDemo](Demos/FMX/Android/CameraPreviewDemo) also provides an overview in how to deploy Python3.9 and use the interoperability between Delphi and Python.
+
+### Setting up your environment ###
+Before using one of the demos available under [Android demos](Demos/FMX/Android), open [PyDistFinder](Demos/FMX/Android/PyDistFionder) project and compilet it. It is used in the pre-build event of the related demos projects.
