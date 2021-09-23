@@ -20,6 +20,7 @@ All the above parts of Python4Delphi are supported under the following platforms
 - Windows 64 bits
 - MacOS (Delphi only)
 - Linux
+- Android
 
 Only Unicode versions of Delphi are supported (Delphi 2009 or later). WrapDelphi uses extended RTTI if available.  Also note that, with the exception of TPythonGUIInputOutput which is VCL dependent, the Python4Delphi components are non visual and can be used in Console, VCL or FMX projects.
 
