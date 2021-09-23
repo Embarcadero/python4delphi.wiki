@@ -8,3 +8,6 @@ The [Android demo](Demos/FMX/Android/Demo00) uses [PyDistFinder](Demos/FMX/Andro
 
 ### Setting up your environment ###
 Before using one of the demos available under [Android demos](Demos/FMX/Android), open [PyDistFinder](Demos/FMX/Android/PyDistFionder) project and compilet it. It is used in the pre-build event of the related demos projects.
+
+**Notes:**
+- The libpythonX.X.so **must** be deployed in the same remote path as your Delphi Android appication.
