@@ -1,4 +1,4 @@
-# How to deploy Python with a Delphi Android application #
+# How to deploy Python within a Delphi Android application #
 
 The [Android demo directory](Demos/FMX/Android/Demo00) provides a sample of how to deploy Python with your Delphi Android applications.
 Python 3.9 is also availabe as an Android cross-compiled version within this repo. Fell free to use it and create your our deployable Python3 version.
