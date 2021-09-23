@@ -1,0 +1,1 @@
+# How to deploy Python with an Delphi Android application #
