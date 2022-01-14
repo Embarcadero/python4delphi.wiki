@@ -10,7 +10,10 @@ The [Android demo](Demos/FMX/Android/Demo00) uses [PyDistFinder](Demos/FMX/Andro
 Before using one of the demos available under [Android demos](Demos/FMX/Android), open [PyDistFinder](Demos/FMX/Android/PyDistFionder) project and compilet it. It is used in the pre-build event of the related demos projects.
 
 **Notes:**
-- The libpythonX.X.so **must** be deployed at the same remote path as your Delphi Android appication. This is already setted in the deployment configuration of the demos projects.
+- The libpythonX.X.so **must** be deployed at the same remote path as your Delphi Android application. This is already set in the deployment configuration of the demos projects.
 
 ### Running a sample ###
-After building the **PyDistFinder** project, just make sure you've configured the Android SDK in your Delphi IDE and attatch your device. After doing so, you're able to deploy and run the sample project. 
+After building the **PyDistFinder** project, just make sure you've configured the Android SDK in your Delphi IDE and attach your device. After doing so, you're able to deploy and run the sample project. 
+
+### Additional Python versions ###
+You can find Python [3.8.0, 3.9.0 and 3.10.0] for Android in the [python3-android](https://github.com/lmbelo/python3-android) project repository.
