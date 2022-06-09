@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/821930/172723278-ba94a9de-80b2-4eff-9c6b-85e29ee43fde.png" alt="Python4Delphi Logo" align="right">
+<a href="https://github.com/Embarcadero/python4delphi/"><img src="https://user-images.githubusercontent.com/821930/172723278-ba94a9de-80b2-4eff-9c6b-85e29ee43fde.png" alt="Python4Delphi Logo" align="right"></a>
 
 Python for Delphi (P4D) is a set of free components that wrap up the Python dll into Delphi and Lazarus (FPC). They let you easily execute Python scripts, create new Python modules and new Python types. You can create Python extensions as dlls and much more.  P4D provides different levels of functionality:
 
